@@ -1,0 +1,6 @@
+{
+  "name": "ZetaStream — Фильмы, Сериалы, Игры",
+  "description": "Кроссплатформенный каталог фильмов, сериалов и игр для Windows и Android с потоковым просмотром, выбором вариантов качества и менеджером загрузок.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
